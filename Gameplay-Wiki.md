@@ -1,2 +1,0 @@
-Neo Tinkers' strives to be a faithful 1:1 parity of Tinkers' Construct, by SlimeKnights.
-Therefore, for a gameplay wiki, you can refer to the official Tinkers' Construct 3 wiki found here: [Official Wiki - endorsed by Neo Tinkers'](https://slimeknights.github.io/docs/gameplay/tinkers-construct-3/)
